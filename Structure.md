@@ -20,8 +20,11 @@ Notice that both the implementations are not efficient in latency and overhead.
 
 The *StubbornLink* class implements a stubborn link abstraction.
 
-The *PerfectLink* class implements a perfect link abstraction. 
-Notice that the implementation compares messages through the '==' operator. Two messages carrying the same contents are thus assumed equivalent and additional content (e.g. an identifier) could be necessary to distinguish two messages equivalent in contents but semantically different.
+There are two implementation of a perfect link abstraction:
+- *PerfectLinkOnStubborn* that relies on a stubborn link
+- *PerfectLinkPingPong* that leverages a fairloss link avoiding infinite retransmissions through an mechanism based on acknowledgements.
+
+**Notice** that the implementation compares messages through the '==' operator. Two messages carrying the same contents are thus assumed equivalent and additional content (e.g. an identifier) could be necessary to distinguish two messages equivalent in contents but semantically different.
 
 #### [DS_simulation.py](https://github.com/giovannifarina/DDS_primitives_and_protocols/blob/main/DS_simulation.py)
 The module *DS_simulation.py* orchestrates the simulation.
