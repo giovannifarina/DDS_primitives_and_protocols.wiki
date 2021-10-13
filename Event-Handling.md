@@ -1,4 +1,3 @@
-### Event Handling
 The pseudo-codes analyzed in the course are defined following the event-driven programming paradigm. 
 
 An [event](https://en.wikipedia.org/wiki/Event_(computing)) is an action or occurrence recognized by software that may be handled by the software.
