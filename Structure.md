@@ -26,6 +26,8 @@ There are two implementation of a perfect link abstraction:
 
 **Notice** that the implementation compares messages through the '==' operator. Two messages carrying the same contents are thus assumed equivalent and additional content (e.g. an identifier) could be necessary to distinguish two messages equivalent in contents but semantically different.
 
+The perfect link implementations supports message tags: a component can get delivery events only for a specific message tag, to support the exchange of several message types in a distributed protocol.
+
 #### [DS_simulation.py](https://github.com/giovannifarina/DDS_primitives_and_protocols/blob/main/DS_simulation.py)
 The module *DS_simulation.py* orchestrates the simulation.
 
