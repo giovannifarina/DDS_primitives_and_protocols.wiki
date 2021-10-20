@@ -45,3 +45,12 @@ The module *eventHadler.py* supports event-driven programming (details below).
 #### [DDSLogger.py](https://github.com/giovannifarina/DDS_primitives_and_protocols/blob/main/DDSlogger.py)
 
 The module *DDSlogger.py* supports logging functionalities (details below).
+
+#### [failure_detector.py](https://github.com/giovannifarina/DDS_primitives_and_protocols/blob/main/failure_detector.py)
+
+The module *failure_detector.py* contains the implementation of some of the failure detectors seen during the course.
+
+There is one implementations available:
+- *PerfectFailureDetector*
+
+Notice that the *PerfectFailureDetector* relies on the assumption of a synchronous system. Currently the framework do not provided additional tools helping in the identification of the processing and messange exchange delays. Considering that all the distributed system is deployed on a single machine through mininet, order of several seconds should be considered as a timeout.
